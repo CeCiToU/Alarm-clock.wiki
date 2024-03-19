@@ -1,0 +1,2 @@
+## Circuit View
+![](https://cdn.discordapp.com/attachments/1129143488173330503/1219543753178746891/image.png?ex=660bafa0&is=65f93aa0&hm=8a0c309a3d22f43d7b25328fef2c1b3b387665adcb2e866ffd1b290fb5a6b262&)
